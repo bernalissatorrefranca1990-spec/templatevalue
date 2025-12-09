@@ -1,0 +1,15 @@
+# Initialize git repository
+git init
+
+# Add all files
+git add .
+
+# Commit files
+git commit -m "Initial commit"
+
+# Go to GitHub and create a new repository (don't initialize with README)
+# Then run these commands (replace YOUR-USERNAME with your GitHub username):
+
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/template-builder.git
+git push -u origin main
